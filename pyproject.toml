@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "symsim"
+version = "0.1.0"
+description = "Toy crystal lattices, their (magnetic) symmetries, and the effects those symmetries allow"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+notebooks = ["jupyter", "ipykernel"]
+symmetry = ["spglib>=2.0"]
+dev = ["pytest", "nbformat", "nbconvert", "ipykernel"]
+
+[tool.setuptools]
+packages = ["symsim"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
